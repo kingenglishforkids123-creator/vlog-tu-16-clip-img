@@ -12,6 +12,7 @@
 - `clips_dir`: nơi tìm clip. Có thể bỏ nếu mỗi `clip` là đường dẫn đầy đủ.
 - `music`: `"theme"` (nhạc kênh, mặc định), đường dẫn file khác, hoặc `null` để không có nhạc.
 - `bed`: một đoạn chỉ có tiếng nền vườn, không tiếng nói, không va chạm. Được lặp liền mạch dưới cả video để âm nền không giật giữa các cảnh. Bỏ trống thì không có tiếng nền.
+- `look`: bộ lọc màu ffmpeg cho cả video, ví dụ `"eq=saturation=1.07:contrast=1.03"`. Bỏ trống thì giữ màu gốc.
 
 ## Mỗi cảnh trong `shots`
 

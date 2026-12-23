@@ -103,7 +103,7 @@ if whoosh:
     for i, x in enumerate(whoosh): F.append(f'[w{i}]adelay={round(x*1000)}:all=1[y{i}]')
     F.append(''.join(f'[y{i}]' for i in range(n))+f'amix={n}:normalize=0:duration=longest,apad=whole_dur={D},atrim=0:{D}[wh]'); mix.append('[wh]')
 F.append(f"{''.join(mix)}amix={len(mix)}:normalize=0:duration=first,alimiter=limit=0.8:level=0,volume=0.3dB,afade=t=out:st={D-.5}:d=0.5[a]")
-F.append(f'[{prev}]ass=c.ass:fontsdir=fonts,fade=t=out:st={D-.35}:d=0.35[v]')
+F.append(f'[{prev}]'+(P['look']+',' if P.get('look') else '')+f'ass=c.ass:fontsdir=fonts,fade=t=out:st={D-.35}:d=0.35[v]')
 out = os.path.abspath(a.out); os.chdir(W)
 ff(I+['-filter_complex',';'.join(F),'-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','18','-maxrate','16M','-bufsize','24M','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','192k','-t',str(D),'-movflags','+faststart',out])
 

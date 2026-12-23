@@ -1,0 +1,112 @@
+{
+ "clips_dir": "clips/",
+ "music": "theme",
+ "look": "eq=saturation=1.07:contrast=1.03",
+ "bed": { "clip": "IMG_8213", "in": 0.1, "len": 2.9 },
+ "lines": [
+  {
+   "gap": 0.25,
+   "shots": [
+    { "clip": "IMG_8233", "in": 84.9, "max": 3.4, "captions": [ "{Ba tui} có nuôi|mấy con vịt." ] },
+    { "clip": "IMG_8232", "in": 3.2, "max": 3.5, "trans": "smoothleft", "captions": [ "Chiều chiều|{ba cho ăn}," ] },
+    { "clip": "IMG_8234", "in": 57, "max": 4, "push": 0.03, "captions": [ "sáng ra là|{đẻ mấy trứng} liền hà." ] }
+   ]
+  },
+  {
+   "gap": 0.4,
+   "shots": [
+    { "clip": "IMG_8218", "in": 1.2, "max": 4.75, "trans": "smoothup", "captions": [ "Kế bên nhà|là {ruộng lúa},", "xanh mướt,|{mát con mắt} luôn." ] }
+   ]
+  },
+  {
+   "gap": 0.4,
+   "shots": [
+    { "clip": "IMG_8231", "in": 0.05, "max": 1.06, "gain": null, "push": 0.05, "trans": "smoothleft", "captions": [ "Sau nhà trồng|mấy {cây ổi, cây mận}." ] },
+    { "clip": "IMG_8227", "in": 0.05, "max": 2.6, "gain": null, "push": 0.04, "captions": [ "Nay tui {ra thăm} nè." ] }
+   ]
+  },
+  {
+   "gap": 0.35,
+   "shots": [
+    { "clip": "IMG_8213", "in": 0.4, "max": 2.6, "trans": "zoomin", "push": 0.04, "captions": [ "Cây sơ ri|bông {hồng hồng}," ] },
+    { "clip": "IMG_8211", "in": 0.12, "max": 1.5, "gain": null, "captions": [ "trái thì còn|{xanh lè} hà." ] },
+    { "clip": "IMG_8223", "in": 0.3, "max": 3.7, "trans": "smoothleft", "captions": [ "Bông mận nó|{xù xù} vậy đó," ] },
+    { "clip": "IMG_8221", "in": 0.1, "max": 1.55, "gain": null, "push": 0.06, "captions": [ "mà ra trái {đỏ au}." ] }
+   ]
+  },
+  {
+   "gap": 0.35,
+   "shots": [
+    { "clip": "IMG_8224", "in": 1.2, "max": 2.55, "gain": null, "trans": "smoothup", "push": 0.03, "captions": [ "{Ngó lên} coi," ] },
+    { "clip": "IMG_8226", "in": 9.2, "max": 3.2, "captions": [ "bọc túi|{đầy nhóc} luôn." ] },
+    { "clip": "IMG_8225", "in": 3.2, "max": 4, "captions": [ "Hổng bọc là sâu|nó {ăn hết trơn}." ] }
+   ]
+  },
+  {
+   "gap": 0.4,
+   "shots": [
+    { "clip": "IMG_8228", "in": 0.1, "max": 2.6, "trans": "smoothleft", "push": 0.05, "captions": [ "Mít thì phải {bọc túi}|lại cẩn thận." ] }
+   ]
+  },
+  {
+   "gap": 0.35,
+   "shots": [
+    { "clip": "IMG_8229", "in": 0.05, "max": 2.0, "push": 0.05, "captions": [ "Trái này {bự dữ thần}." ] }
+   ]
+  },
+  {
+   "gap": 0.4,
+   "shots": [
+    { "clip": "IMG_8230", "in": 0.2, "max": 4, "gain": null, "trans": "zoomin", "captions": [ "Ý trời, trái này|{nứt banh} luôn rồi!" ] }
+   ]
+  },
+  {
+   "gap": 0.4,
+   "shots": [
+    { "clip": "IMG_8227", "in": 4.2, "max": 2.3, "trans": "smoothleft", "captions": [ "{Tới cây ổi} rồi." ] },
+    { "clip": "IMG_8199", "in": 3.8, "max": 3.2, "captions": [ "Để tui lựa mấy trái|{ngon ngon} hái vô." ] }
+   ]
+  },
+  {
+   "gap": 1.55,
+   "count": 1,
+   "breath": { "clip": "IMG_8201", "in": 0.9, "max": 1.8 },
+   "shots": [
+    { "clip": "IMG_8200", "in": 0.1, "max": 3.45, "hold": true, "captions": [ "{Một trái} nè." ] }
+   ]
+  },
+  {
+   "at": 2.0,
+   "count": 2,
+   "caption": "{Hai trái}."
+  },
+  {
+   "land": 0.2,
+   "count": 3,
+   "shots": [
+    { "clip": "IMG_8202", "in": 0.03, "max": 0.77, "real": 0.42, "hold": true, "push": 0.04, "captions": [ "{Ba trái}." ] }
+   ]
+  },
+  {
+   "land": 0.25,
+   "count": 4,
+   "shots": [
+    { "clip": "IMG_8204", "in": 0.1, "max": 1.65, "real": 0.9, "hold": true, "push": 0.04, "captions": [ "{Bốn trái},|đã luôn!" ] }
+   ]
+  },
+  {
+   "gap": 0.4,
+   "shots": [
+    { "clip": "IMG_8205", "in": 0.1, "max": 1.36, "gain": null, "trans": "smoothleft", "captions": [ "Mận {chín đỏ}|quá trời," ] },
+    { "clip": "IMG_8206", "in": 0.1, "max": 1.65, "real": 1.1, "hold": true, "push": 0.04, "captions": [ "bẻ luôn {một chùm}." ] },
+    { "clip": "IMG_8208", "in": 0.05, "max": 1.7, "real": 1.2, "hold": true, "push": 0.04, "captions": [ "{Đầy mẹt} rồi,", "đem vô {cả nhà} ăn." ] }
+   ]
+  },
+  {
+   "gap": 0.4,
+   "shots": [
+    { "clip": "IMG_8210", "in": 0.1, "max": 2.0, "gain": null, "trans": "zoomin", "push": 0.04, "captions": [ "Bà con thích {ổi hay mận},|tui hái cho!" ] }
+   ]
+  }
+ ]
+}

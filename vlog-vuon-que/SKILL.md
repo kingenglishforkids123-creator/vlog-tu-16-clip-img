@@ -1,6 +1,6 @@
 ---
 name: vlog-vuon-que
-description: Dựng vlog dọc 9:16 về vườn cây, nhà quê, thu hoạch trái cây, vật nuôi từ các clip quay bằng điện thoại. Tự cắt phần thừa đầu/cuối, giữ mỗi cảnh 2-3 giây, chọn cảnh hook, sắp xếp thành câu chuyện, chuyển cảnh mượt, thêm chữ dẫn chuyện và nhạc chủ đề riêng của kênh. Dùng khi người dùng gửi nhiều file .mov/.mp4 (IMG_xxxx) và nói "edit thành vlog", "ghép các đoạn video này", "cắt bỏ đầu cuối", "mỗi đoạn 2-3 giây", "sắp xếp video phù hợp", "làm vlog vườn / đồng quê", "thêm clip vào video trên", "đưa cảnh này lên hook", "dùng nhạc kênh", kể cả khi không nhắc tên skill. Không dùng cho video affiliate sản phẩm, video dựng từ ảnh hay video tạo bằng AI.
+description: Dựng vlog dọc 9:16 về vườn cây, nhà quê, thu hoạch trái cây, vật nuôi từ các clip quay bằng điện thoại. Tự cắt phần thừa đầu/cuối, giữ mỗi cảnh 2-3 giây, chọn cảnh hook, sắp xếp thành câu chuyện, chuyển cảnh mượt, thêm chữ dẫn chuyện, nhạc chủ đề riêng của kênh, và bản có giọng kể chuyện miền Tây (giọng Dang Pham, Linh Phuong trên GenMax hoặc người dùng tự thu) với cảnh cắt khớp từng câu nói. Dùng khi người dùng gửi nhiều file .mov/.mp4 (IMG_xxxx) và nói "edit thành vlog", "ghép các đoạn video này", "cắt bỏ đầu cuối", "mỗi đoạn 2-3 giây", "sắp xếp video phù hợp", "làm vlog vườn / đồng quê", "thêm clip vào video trên", "đưa cảnh này lên hook", "dùng nhạc kênh", "thêm giọng đọc", "kể chuyện storytelling", "thu giọng genmax", "khớp lời thoại", kể cả khi không nhắc tên skill. Không dùng cho video affiliate sản phẩm, video dựng từ ảnh hay video tạo bằng AI.
 ---
 
 # Vlog vườn quê
@@ -63,6 +63,10 @@ Chọn chuyển cảnh theo ý nghĩa, đừng dùng ngẫu nhiên: `fade` trong
 
 Gửi video cho người dùng kèm bảng thời gian ngắn, những clip bị làm chậm hoặc thay tiếng, và những câu chữ cần họ xác nhận. Nói rõ là chỉ kiểm tra âm thanh bằng phân tích chứ không nghe được.
 
+## Bản có giọng kể chuyện
+
+Khi người dùng muốn giọng đọc, kể chuyện, thu voice hoặc khớp lời thoại, đọc `references/giong-ke.md` rồi dùng `scripts/narrate.py` thay cho Bước 3 và 4. Trình tự: viết lời dân dã miền Tây, thu giọng, tách câu, cắt cảnh theo chỗ ngắt câu của bản thu. Giọng quyết định độ dài cảnh, không làm ngược lại.
+
 ## Nhạc kênh
 
 `assets/nhac_chu_de_kenh.mp3` (1 phút 56 giây, không lời) là nhạc chủ đề người dùng đã trả credit để dùng xuyên suốt kênh. Luôn dùng bản này từ giây 0 và không tạo nhạc mới trừ khi được yêu cầu, vì sự lặp lại mới làm khán giả nhớ kênh.
@@ -87,4 +91,5 @@ Ví dụ:
 
 - **"thêm các video này":** quét clip mới, chèn vào đúng phần trong câu chuyện, không nối vào cuối.
 - **"đưa ... lên hook":** đổi thứ tự trong plan và viết lại chữ cho mạch chuyện liền.
+- **"thu lại câu ...":** chỉ thu lại câu đó, thay bằng `narrate.py split --lines`, rồi dựng lại.
 - **"video 1", "video trên" mà có nhiều bản:** làm cho bản hợp lý nhất và nói rõ đã chọn bản nào.

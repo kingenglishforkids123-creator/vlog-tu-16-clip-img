@@ -7,9 +7,6 @@ clips/
 *.wav
 *.skill
 *.mp3
-ke-chuyen/bs/
-ke-chuyen/w[A-Z]/
-ke-chuyen/plan_[DP].json
 __pycache__/
 .env*
 *.key
