@@ -15,6 +15,12 @@ Hỏi ngắn, chừng 4 câu, rồi chờ trả lời:
 
 Không bịa. Chưa có câu trả lời thì viết nháp với chỗ giả định đặt trong [ngoặc vuông] và nói rõ, không thu giọng các câu đó. Lời thoại đặt vào miệng người thân phải là câu họ có nói.
 
+**Hỏi rõ vai vế trước khi thu:** người kể là con ruột, con dâu hay con rể, "ba" là ba ai. Ở miền Tây con dâu, con rể đều gọi "ba", nên đọc lời nhắn rất dễ hiểu ngược.
+
+## Một chuyện, nhiều giọng
+
+Khi người dùng muốn cả giọng nữ và giọng nam, viết hai kịch bản riêng theo góc nhìn từng người, không cho hai giọng đọc cùng một bài. Khác nhau ở câu móc, điều còn thiếu, câu lặng và lời mời; các chi tiết thật có thể dùng chung. Đăng cách nhau vài hôm, bản sau như lời đáp của bản trước. Câu nói thay người vắng mặt thì xin người đó đồng ý.
+
 ## Năm nhịp
 
 | Nhịp | Việc cần làm |
