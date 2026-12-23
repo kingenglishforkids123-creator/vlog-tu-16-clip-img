@@ -69,7 +69,9 @@ def build(a):
         q = {k: v for k, v in q.items() if k != 'captions'}; m = q.pop('max'); o = (st[i+1]+X-st[i]-(X if q.get('hold') and i else 0))/F
         q['out'] = o; q['len'] = min(m, o)
         if o <= m+.01: q.pop('real', None); q['len'] = o
-        q['texts'] = [[x-st[i]/F-.04, min(y+.12, (st[i+1]+X)/F)-st[i]/F, z] for k, x, y, z in cap if k == i]; B['shots'].append(q)
+        q['texts'] = [[x-st[i]/F-.04, min(y+.12, (st[i+1]+X)/F)-st[i]/F, z] for k, x, y, z in cap if k == i]
+        for u, w in zip(q['texts'], q['texts'][1:]): u[1] = min(u[1], w[0])     # captions never overlap
+        B['shots'].append(q)
         print(f"{cuts[i]:6.2f}s {q['clip']:<14}{o:5.2f}s {'slow x%.1f' % (o/m) if o > m+.01 else '':9} {' / '.join(plain(z) for *_, z in q['texts'])}")
         if o < .9: print(f'  note: only {o:.2f}s on screen; merge this shot with a neighbour')
         if o > m*3: print('  note: slowed more than 3x; use a longer clip or shorter line')
