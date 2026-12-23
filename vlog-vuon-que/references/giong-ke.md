@@ -5,7 +5,7 @@ Nguyên tắc: thu giọng trước, đo chỗ ngắt câu thật trong bản th
 ## 1. Viết lời
 
 - Như người miền Tây ngồi nói chuyện với bà con: "tui", "ba tui", "hổng", "nè", "hà", "nghen", "dữ thần", "quá trời". Câu ngắn, từ đơn giản, không văn vẻ, không giọng quảng cáo.
-- Mở bằng chuyện nhà rồi mới dắt ra vườn. Mẫu được người dùng gợi ý: ba nuôi mấy con vịt, chiều cho ăn, sáng đẻ trứng, sau nhà trồng ổi trồng mận, bữa nay ra thăm.
+- Mở bằng con vật hay cái cây đang thấy trong hình, rồi mới dắt ra vườn: của ai, mỗi ngày nó làm gì, có gì bất ngờ. Không giới thiệu người kể. Công thức và mẫu ở mục "Mở đầu" trong `kich-ban-storytelling.md`.
 - **Nói cái gì thì hình phải là cái đó.** Người dùng đã bắt sửa vì lời nói cây ổi cây mận mà hình là ruộng lúa. Cảnh nào nổi bật thì phải có câu riêng cho nó.
 - Mỗi cảnh một ý, khoảng 5-12 chữ (tốc độ chừng 3,5-4 chữ mỗi giây).
 - Chuyện nhà (ai trồng, ai nuôi, làm gì với trái) chỉ dùng điều người dùng đã kể. Chi tiết tự thêm thì nêu ra khi giao.

@@ -65,7 +65,7 @@ Gửi video cho người dùng kèm bảng thời gian ngắn, những clip bị
 
 ## Bản có giọng kể chuyện
 
-Viết kịch bản trước, theo `references/kich-ban-storytelling.md`: năm nhịp Móc, Thiếu, Thấy, Lặng, Mời, dựa trên chuyện thật của người dùng. Đây là phần người dùng coi trọng nhất vì video dùng để xây thương hiệu cá nhân.
+Viết kịch bản trước, theo `references/kich-ban-storytelling.md`: các nhịp Móc, Thiếu (tùy chọn), Thấy, Lặng, Mời, dựa trên chuyện thật của người dùng. Đây là phần người dùng coi trọng nhất vì video dùng để xây thương hiệu cá nhân. Mở đầu vào chuyện từ con vật hay cái cây đang thấy trong hình, không giới thiệu người kể là ai.
 
 Khi người dùng muốn giọng đọc, kể chuyện, thu voice hoặc khớp lời thoại, đọc `references/giong-ke.md` rồi dùng `scripts/narrate.py` thay cho Bước 3 và 4. Trình tự: viết lời dân dã miền Tây, thu giọng, tách câu, cắt cảnh theo chỗ ngắt câu của bản thu. Giọng quyết định độ dài cảnh, không làm ngược lại.
 
@@ -93,5 +93,6 @@ Ví dụ:
 
 - **"thêm các video này":** quét clip mới, chèn vào đúng phần trong câu chuyện, không nối vào cuối.
 - **"đưa ... lên hook":** đổi thứ tự trong plan và viết lại chữ cho mạch chuyện liền.
+- **"vào chuyện tự nhiên hơn", "bỏ câu giới thiệu":** viết lại mở đầu theo mục "Mở đầu" trong `references/kich-ban-storytelling.md`, chỉ thu lại các câu đó, sửa caption cho khớp.
 - **"thu lại câu ...":** chỉ thu lại câu đó, thay bằng `narrate.py split --lines`, rồi dựng lại.
 - **"video 1", "video trên" mà có nhiều bản:** làm cho bản hợp lý nhất và nói rõ đã chọn bản nào.

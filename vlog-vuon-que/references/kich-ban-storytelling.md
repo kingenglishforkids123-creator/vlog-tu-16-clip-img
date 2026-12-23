@@ -19,19 +19,41 @@ Không bịa. Chưa có câu trả lời thì viết nháp với chỗ giả đ�
 
 ## Một chuyện, nhiều giọng
 
-Khi người dùng muốn cả giọng nữ và giọng nam, viết hai kịch bản riêng theo góc nhìn từng người, không cho hai giọng đọc cùng một bài. Khác nhau ở câu móc, điều còn thiếu, câu lặng và lời mời; các chi tiết thật có thể dùng chung. Đăng cách nhau vài hôm, bản sau như lời đáp của bản trước. Câu nói thay người vắng mặt thì xin người đó đồng ý.
+Khi người dùng muốn cả giọng nữ và giọng nam, viết hai kịch bản riêng theo góc nhìn từng người, không cho hai giọng đọc cùng một bài. Khác nhau ở cách nói, các việc riêng của từng người, câu lặng và lời mời; các chi tiết thật có thể dùng chung. Hai bản mở bằng cùng một cảnh thì đổi câu chữ cho khác và khuyên đăng cách nhau ít nhất một tuần, hoặc mỗi bản một nơi. Câu nói thay người vắng mặt thì xin người đó đồng ý.
 
-## Năm nhịp
+## Các nhịp
 
 | Nhịp | Việc cần làm |
 |---|---|
-| 1. Móc | Một câu lạ, có người trong đó, dưới 4 giây |
-| 2. Thiếu | Điều người kể bỏ lỡ hay chưa làm được. Dám nhận phần chưa hay của mình |
+| 1. Móc | Vào chuyện từ thứ đang thấy trong hình (xem "Mở đầu" bên dưới) |
+| 2. Thiếu (tùy chọn) | Điều người kể bỏ lỡ hay chưa làm được. Không đặt ở mở đầu; nếu dùng thì để gần nhịp Lặng |
 | 3. Thấy | Hai, ba chi tiết cụ thể: giờ giấc, con số, việc làm tay. Để chi tiết tự nói lên tình cảm |
 | 4. Lặng | Một câu cảm xúc, ngắn nhất bài, nghỉ dài trước đó (`gap` 0,6-0,8), cảnh giữ lâu, không chuyển cảnh mạnh |
 | 5. Mời | Một việc nhỏ người xem làm được ngay, dính với cảm xúc vừa rồi |
 
 Sau nhịp Lặng nên có một đoạn hành động ấm lên (hái trái, đếm) để người xem thở trước lời mời.
+
+## Mở đầu: vào chuyện từ thứ đang thấy
+
+Đây là cách người dùng đã chọn sau khi bỏ các bản mở bằng lời giới thiệu. Dùng mặc định cho cả giọng nam và giọng nữ, khoảng 9-10 giây:
+
+| Câu | Việc cần làm | Hình |
+|---|---|---|
+| 1 | Chỉ vào con vật hay cái cây trong hình, nói của ai. Dưới 4 giây | Cảnh hook, con vật đi sát ống kính |
+| 2 | Một chuyện nhỏ nó làm mỗi ngày | Cả bầy, cả cây |
+| 3 | Chuyện đó dồn lại thành điều bất ngờ, có người thân trong đó | Cảnh giữ lâu, con vật đi khuất dần |
+
+Rồi sang thẳng việc người thân làm mỗi ngày, không cần câu nối.
+
+Mẫu tự đặt để thấy nhịp, đừng chép lại: "Mấy con gà này, má tui nuôi đó. / Chiều nào tụi nó cũng rủ nhau lên cây ngủ. / Bữa nào mưa, má mở cửa ra là thấy nguyên bầy đứng ké ngoài hiên."
+
+- Không giới thiệu vai vế ("Tui là con trai", "Tui là con dâu"), nghe như đọc lý lịch. Chữ "ba tui", "má tui" trong câu 1 là đủ, người xem tự hiểu dần.
+- Không mở bằng nhà xa bao nhiêu, bận việc gì, bao lâu mới về, hay câu tự trách. Người xem chưa thương ai thì chưa nghe chuyện của người kể.
+- Chi tiết ở câu 2 và 3 phải là chuyện thật người dùng kể. Chưa có thì hỏi: "Con vật, cái cây này mỗi ngày làm gì? Có bữa nào nó làm nhà mình bất ngờ không?"
+- Câu 3 nhắc tới vật chưa có trong clip (rổ trứng, ổ gà) thì vẫn dựng được, nhưng xin người dùng quay thêm 3-5 giây.
+- Bỏ câu nào ở mở đầu thì đọc lại đoạn cuối và caption: chữ "như tui", "bữa nay ghé được" còn hiểu được không.
+
+Người dùng muốn mở kiểu khác cho một video thì theo họ.
 
 ## Quy tắc câu chữ
 
@@ -43,7 +65,7 @@ Sau nhịp Lặng nên có một đoạn hành động ấm lên (hái trái, đ
 
 ## Tự chấm trước khi thu
 
-Trả lời được cả bốn câu mới thu: Xem 3 giây đầu có biết chuyện về ai không? Có chi tiết nào chỉ nhà này mới có không? Bỏ câu nào mà chuyện vẫn nguyên thì bỏ. Có câu nào người thân nghe sẽ nói "đâu có vậy" không?
+Trả lời được cả bốn câu mới thu: Xem 4 giây đầu có biết chuyện về ai không, mà không cần câu giới thiệu? Có chi tiết nào chỉ nhà này mới có không? Bỏ câu nào mà chuyện vẫn nguyên thì bỏ. Có câu nào người thân nghe sẽ nói "đâu có vậy" không?
 
 ## Giữ an toàn cho người thân
 
