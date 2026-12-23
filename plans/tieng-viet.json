@@ -1,0 +1,32 @@
+{
+  "clips_dir": "clips/",
+  "music": "theme",
+  "bed": {"clip": "IMG_8213", "in": 0.1, "len": 2.9},
+  "shots": [
+    {"clip": "IMG_8233", "in": 84.9, "len": 2.4, "text": "Ê vịt, đi đâu mà {vội thế}?"},
+    {"clip": "IMG_8232", "in": 3.2, "len": 2.5, "trans": "smoothleft", "text": "Ăn no đi nhé,|mình ra vườn {hái trái cây}"},
+    {"clip": "IMG_8234", "in": 57, "len": 2.8, "push": 0.03, "text": "Đoán xem hôm nay|hái được {mấy trái ổi}?"},
+    {"clip": "IMG_8218", "in": 1.2, "len": 2.8, "trans": "smoothup", "text": "Vườn nằm ngay|cạnh {ruộng lúa}"},
+    {"clip": "IMG_8231", "in": 0.05, "len": 1.05, "out": 2, "gain": null, "push": 0.05, "text": "{Vào vườn} thôi!"},
+    {"clip": "IMG_8213", "in": 0.4, "len": 2.2, "trans": "zoomin", "push": 0.04, "text": "Sơ ri đang {trổ hoa}"},
+    {"clip": "IMG_8211", "in": 0.12, "len": 1.38, "out": 2, "gain": null, "text": "Có trái rồi,|mà còn {xanh lè}"},
+    {"clip": "IMG_8223", "in": 0.3, "len": 2.3, "trans": "smoothleft", "text": "Hoa mận {nở bung}"},
+    {"clip": "IMG_8221", "in": 0.1, "len": 1.6, "out": 2, "gain": null, "push": 0.06, "text": "Trái này bắt đầu {đỏ rồi}"},
+    {"clip": "IMG_8224", "in": 1.2, "len": 2.2, "gain": -8, "trans": "smoothup", "push": 0.03, "text": "Nhìn lên trên|mới {bất ngờ}…"},
+    {"clip": "IMG_8226", "in": 9.2, "len": 2.5, "text": "Cả cây treo đầy|{túi xanh đỏ tím}"},
+    {"clip": "IMG_8225", "in": 3.2, "len": 2.2, "text": "Bọc lại cho {sâu khỏi cắn}"},
+    {"clip": "IMG_8228", "in": 0.2, "len": 2.4, "trans": "smoothleft", "push": 0.05, "text": "Mít cũng được|{mặc áo lưới}"},
+    {"clip": "IMG_8229", "in": 0.05, "len": 2.05, "push": 0.05, "text": "Trái này {to đùng}"},
+    {"clip": "IMG_8230", "in": 0.2, "len": 2.4, "gain": null, "text": "Ôi, trái này|{nứt toác} rồi!"},
+    {"clip": "IMG_8227", "in": 2.2, "len": 2.4, "trans": "smoothleft", "text": "Tới cây ổi rồi,|{hái thôi}!"},
+    {"clip": "IMG_8199", "in": 3.8, "len": 2.2, "trans": "zoomin", "text": "Trái nào cũng {căng tròn}"},
+    {"clip": "IMG_8200", "in": 0.1, "len": 2.5, "hold": true, "texts": [[0, 1.95, "{1 trái}…"], [1.97, 3, "{2 trái}…"]]},
+    {"clip": "IMG_8201", "in": 0.12, "len": 2.1, "text": "Hái thêm {trái nữa}"},
+    {"clip": "IMG_8202", "in": 0.03, "len": 0.77, "out": 2.03, "real": 0.42, "hold": true, "push": 0.04, "text": "{3 trái}…", "text_delay": 0.35},
+    {"clip": "IMG_8204", "in": 0.1, "len": 1.45, "out": 2.1, "real": 0.9, "hold": true, "push": 0.04, "text": "{4 trái ổi}!", "text_delay": 0.35},
+    {"clip": "IMG_8205", "in": 0.1, "len": 1.38, "out": 2, "real": 1.1, "trans": "smoothleft", "text": "Mận chín đỏ,|hái {cả chùm}"},
+    {"clip": "IMG_8206", "in": 0.1, "len": 1.65, "out": 2.1, "real": 1.1, "hold": true, "push": 0.04, "text": "Cho hết {vào mẹt}"},
+    {"clip": "IMG_8208", "in": 0.05, "len": 1.75, "out": 2.13, "real": 1.2, "hold": true, "push": 0.04, "text": "{Đầy mẹt} luôn rồi!"},
+    {"clip": "IMG_8210", "in": 0.1, "len": 2.1, "out": 2.9, "gain": null, "trans": "zoomin", "text": "Bạn thích|{ổi hay mận}?"}
+  ]
+}
