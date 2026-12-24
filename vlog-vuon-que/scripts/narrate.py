@@ -10,7 +10,7 @@ import argparse, array, json, math, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); F, X, SR = 30, 10, 16000   # fps and transition frames match build.py
 def ff(c): subprocess.run(['ffmpeg','-v','error','-y']+c, check=True)
 def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
-def plain(x): return re.sub('[{}]','',x).replace('|',' ')
+def plain(x): return re.sub('[{}~]','',x).replace('|',' ')
 def caps(l): return [x for s in l.get('shots',[]) for x in s.get('captions',[])] or [l['caption']]
 def load(p): return json.load(open(p, encoding='utf-8'))
 
@@ -69,10 +69,10 @@ def build(a):
         q = {k: v for k, v in q.items() if k != 'captions'}; m = q.pop('max'); o = (st[i+1]+X-st[i]-(X if q.get('hold') and i else 0))/F
         q['out'] = o; q['len'] = min(m, o)
         if o <= m+.01: q.pop('real', None); q['len'] = o
-        q['texts'] = [[x-st[i]/F-.04, min(y+.12, (st[i+1]+X)/F)-st[i]/F, z] for k, x, y, z in cap if k == i]
+        q['texts'] = [[x-st[i]/F-.04, min(y+.12, (st[i+1]+X)/F)-st[i]/F, z] for k, x, y, z in cap if k == i and z[0] != '~']   # '~': spoken, not shown
         for u, w in zip(q['texts'], q['texts'][1:]): u[1] = min(u[1], w[0])     # captions never overlap
         B['shots'].append(q)
-        print(f"{cuts[i]:6.2f}s {q['clip']:<14}{o:5.2f}s {'slow x%.1f' % (o/m) if o > m+.01 else '':9} {' / '.join(plain(z) for *_, z in q['texts'])}")
+        print(f"{cuts[i]:6.2f}s {q['clip']:<14}{o:5.2f}s {'slow x%.1f' % (o/m) if o > m+.01 else '':9} {' / '.join(('(ẩn) ' if z[0] == '~' else '')+plain(z) for k, *_, z in cap if k == i)}")
         if o < .9: print(f'  note: only {o:.2f}s on screen; merge this shot with a neighbour')
         if o > m*3: print('  note: slowed more than 3x; use a longer clip or shorter line')
     print(f'total {end:.2f}s')

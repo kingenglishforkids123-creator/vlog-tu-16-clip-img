@@ -60,6 +60,7 @@ Mỗi cảnh dùng các trường của `plan.md` (`clip`, `in`, `real`, `gain`,
 
 - `max`: số giây tối đa lấy được từ `in`, chừa khoảng 0,15 giây cuối clip. Câu dài hơn thì cảnh tự làm chậm.
 - `captions`: phụ đề của cảnh, theo thứ tự nói. Ranh giới phụ đề phải trùng chỗ người đọc ngắt hơi (dấu phẩy, dấu chấm), vì cảnh đổi ngay tại đó.
+  Câu nào chữ đã có sẵn to rõ trong hình (bảng hiệu, biển vui) thì thêm `~` ở đầu: vẫn đọc, vẫn tính nhịp, nhưng không hiện phụ đề đè lên chữ trong hình.
 
 Đặt `gain: null` cho clip có tiếng người để khỏi chồng lên giọng kể.
 
