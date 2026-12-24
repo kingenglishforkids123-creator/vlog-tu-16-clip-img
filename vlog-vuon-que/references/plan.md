@@ -28,10 +28,14 @@
 | `hold` | Giữ khung hình đầu trong lúc chuyển cảnh, cho cảnh có vật rơi ngay đầu | false |
 | `push` | Đẩy máy nhẹ cho cảnh tĩnh, 0.03 đến 0.06 | 0 |
 | `move` | Chỉ cho ảnh: đường lia máy, xem "Dùng ảnh" | đẩy vào nhẹ |
-| `top` | `true`: đưa chữ lên phía trên khung, dùng khi món đang nói nằm thấp và bị chữ che | |
+| `top` | `true`: đưa chữ lên phía trên khung (hoặc ghi số, là vị trí từ trên xuống, khung cao 1920), dùng khi món đang nói nằm thấp và bị chữ che | |
 | `text` | Chữ dẫn chuyện. `\|` xuống dòng, `{...}` tô vàng | không |
 | `texts` | Nhiều chữ trong một cảnh: `[[từ, đến, "chữ"], ...]`, tính bằng giây từ đầu cảnh | không |
 | `text_delay` | Lùi chữ thêm vài giây, ví dụ chờ quả rơi xong | 0 |
+
+## Tên video
+
+`"title": {"text": "Đêm Noel|tại nhà thờ Đức Bà", "out": 3}` ở cấp ngoài cùng hiện tên video màu vàng ngay khung đầu, tắt sau `out` giây. Chỉnh thêm `y` (mặc định 150) và `size` (96). Chọn cảnh đầu có khoảng trời trống phía trên.
 
 ## Dùng ảnh
 

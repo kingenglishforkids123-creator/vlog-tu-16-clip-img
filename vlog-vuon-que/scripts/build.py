@@ -90,8 +90,11 @@ def ts(x): return f'{int(x//3600)}:{int(x//60)%60:02d}:{x%60:05.2f}'
 ev = []
 def cap(b, e, x, top=False):
     x = x.replace('{','\x01').replace('}','\x02').replace('|','\\N').replace('\x01','{\\c&H3CD8FF&}').replace('\x02','{\\c&HFFFFFF&}')
-    t = '\\an8\\pos(540,300)' if top else ''
+    t = f'\\an8\\pos(540,{300 if top is True else top})' if top else ''
     ev.append(f'Dialogue: 0,{ts(b)},{ts(e)},C,,0,0,0,,{{{t}\\fad(140,120)\\fscx86\\fscy86\\t(0,170,\\fscx100\\fscy100)}}{x}')
+if P.get('title'):                       # name of the video, on screen from the first frame
+    q = P['title']; x = q['text'].replace('|','\\N')
+    ev.append(f"Dialogue: 1,{ts(0)},{ts(q.get('out',3))},C,,0,0,0,,{{\\an8\\pos(540,{q.get('y',150)})\\fs{q.get('size',96)}\\c&H3CD8FF&\\fad(0,250)}}{x}")
 for i, s in enumerate(S):
     b = (s['st']+(X*.7 if i else 2))/FPS; e = (s['st']+s['k']-X*.6)/FPS if i < len(S)-1 else D-.25
     if s.get('texts'):
