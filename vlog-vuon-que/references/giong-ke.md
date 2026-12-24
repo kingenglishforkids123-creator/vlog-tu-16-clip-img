@@ -58,6 +58,7 @@ python3 <skill>/scripts/narrate.py split thu-lai.mp3 <nháp>/giong --lines 2,3,6
 
 Mỗi cảnh dùng các trường của `plan.md` (`clip`, `in`, `real`, `gain`, `trans`, `hold`, `push`) nhưng **không ghi `len`/`out`**. Thay vào đó:
 
+- Ảnh: ghi `clip` là file ảnh và `move` (xem "Dùng ảnh" trong `plan.md`), không cần `in`, `max`.
 - `max`: số giây tối đa lấy được từ `in`, chừa khoảng 0,15 giây cuối clip. Câu dài hơn thì cảnh tự làm chậm.
 - `captions`: phụ đề của cảnh, theo thứ tự nói. Ranh giới phụ đề phải trùng chỗ người đọc ngắt hơi (dấu phẩy, dấu chấm), vì cảnh đổi ngay tại đó.
   Câu nào chữ đã có sẵn to rõ trong hình (bảng hiệu, biển vui) thì thêm `~` ở đầu: vẫn đọc, vẫn tính nhịp, nhưng không hiện phụ đề đè lên chữ trong hình.

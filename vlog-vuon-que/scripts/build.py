@@ -21,7 +21,10 @@ def find(c):
     return os.path.abspath(m[0])
 
 for i, s in enumerate(S):
-    s['f'] = find(s['clip']); s['d'], s['hdr'], s['aud'] = probe(s['f']); s.setdefault('out', s['len']); s.setdefault('trans','fade')
+    s['f'] = find(s['clip']); s['img'] = s['f'].lower().endswith(('.jpg','.jpeg','.png','.webp'))
+    if s['img']: s['in'] = 0; s['len'] = s.get('out') or s['len']; s['d'], s['hdr'], s['aud'] = 1e9, False, False
+    else: s['d'], s['hdr'], s['aud'] = probe(s['f'])
+    s.setdefault('out', s['len']); s.setdefault('trans','fade')
     if s['in'] < 0 or s['in']+s['len'] > s['d']+.02: sys.exit(f"shot {i+1} {s['clip']}: {s['in']}+{s['len']}s runs past the clip ({s['d']:.2f}s)")
     if s['trans'] not in TR: sys.exit(f"shot {i+1}: unknown trans {s['trans']}")
     if s['out'] < s['len']-.01 or s.get('real',0) > s['len']: sys.exit(f"shot {i+1}: out must be >= len, and real <= len")
@@ -29,7 +32,26 @@ for i, s in enumerate(S):
     for l in re.sub('[{}]','',s.get('text') or '').split('|'):
         if len(l) > 26: print(f'note: long caption line ({len(l)} chars): {l}')
 
+def photo(s):
+    """Camera move over a still: move = [[x, y, zoom], [x, y, zoom]], centre as 0-1 of the photo, zoom >= 1."""
+    m = s.get('move') or [[.5,.5,1],[.5,.5,1.12]]; n = round(s['out']*FPS)
+    key = hashlib.md5(json.dumps([s['f'],os.path.getsize(s['f']),m,n,1]).encode()).hexdigest()[:12]
+    s['seg'], s['n'] = f'{W}/{key}.mkv', n
+    if os.path.exists(s['seg']): return
+    ff(['-i',s['f'],'-vf','scale=-2:2880:flags=lanczos,format=yuv444p','-frames:v','1','-update','1',f'{W}/{key}.png'])
+    w, h = map(int, subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0',f'{W}/{key}.png']).decode().strip().split(',')[:2])
+    H = min(h, w*16/9); e = []
+    for x, y, z in m:                    # corners of the 9:16 window, kept inside the photo
+        a, b = H*9/16/max(z,1)/2, H/max(z,1)/2; x, y = min(max(x*w,a),w-a), min(max(y*h,b),h-b); e.append((x-a, y-b, x+a, y+b))
+    p = f'min(on/{max(n-1,1)}\\,1)'; p = f'({p}*{p}*(3-2*{p}))'
+    L, T, R, B = (f'({u:.2f}+({v-u:.2f})*{p})' for u, v in zip(*e))
+    tmp = s['seg']+'.part.mkv'
+    ff(['-loop','1','-framerate',str(FPS),'-t',str(n/FPS+.1),'-i',f'{W}/{key}.png','-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-filter_complex',
+        f"[0:v]perspective=x0='{L}':y0='{T}':x1='{R}':y1='{T}':x2='{L}':y2='{B}':x3='{R}':y3='{B}':interpolation=cubic:eval=frame,scale=1080:1920:flags=area,setsar=1,format=yuv420p[v]",
+        '-map','[v]','-map','1:a','-frames:v',str(n),'-t',str(n/FPS),'-c:v','libx264','-preset','veryfast','-crf','12','-c:a','pcm_s16le',tmp]); os.replace(tmp, s['seg']); os.remove(f'{W}/{key}.png')
+
 def seg(s):
+    if s['img']: return photo(s)
     slow = s['out'] > s['len']+.01; r = (s.get('real',0) if slow else s['len']); n = round(s['out']*FPS); g = s.get('gain',0)
     key = hashlib.md5(json.dumps([s['f'],os.path.getsize(s['f']),s['in'],s['len'],s['out'],r,g,2]).encode()).hexdigest()[:12]
     s['seg'], s['n'] = f'{W}/{key}.mkv', n

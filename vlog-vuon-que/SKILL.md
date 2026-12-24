@@ -1,6 +1,6 @@
 ---
 name: vlog-vuon-que
-description: Dựng vlog dọc 9:16 về vườn cây, nhà quê, thu hoạch trái cây, vật nuôi từ các clip quay bằng điện thoại. Tự cắt phần thừa đầu/cuối, giữ mỗi cảnh 2-3 giây, chọn cảnh hook, sắp xếp thành câu chuyện, chuyển cảnh mượt, thêm chữ dẫn chuyện, nhạc chủ đề riêng của kênh, và bản có giọng kể chuyện miền Tây (giọng Dang Pham, Linh Phuong trên GenMax hoặc người dùng tự thu) với cảnh cắt khớp từng câu nói. Dùng khi người dùng gửi nhiều file .mov/.mp4 (IMG_xxxx) và nói "edit thành vlog", "ghép các đoạn video này", "cắt bỏ đầu cuối", "mỗi đoạn 2-3 giây", "sắp xếp video phù hợp", "làm vlog vườn / đồng quê", "thêm clip vào video trên", "đưa cảnh này lên hook", "dùng nhạc kênh", "thêm giọng đọc", "kể chuyện storytelling", "thu giọng genmax", "khớp lời thoại", "storytelling xây thương hiệu", "kịch bản kể chuyện vườn quê", kể cả khi không nhắc tên skill. Không dùng cho video affiliate sản phẩm, video dựng từ ảnh hay video tạo bằng AI.
+description: Dựng vlog dọc 9:16 từ clip và ảnh quay bằng điện thoại về vườn cây, nhà quê, vật nuôi, thu hoạch, bữa ăn, quán xá. Cắt phần thừa, mỗi cảnh 2-3 giây, chọn hook, sắp thành câu chuyện, chuyển cảnh mượt, chữ dẫn chuyện, nhạc riêng của kênh, và giọng kể miền Tây (Dang Pham, Linh Phuong trên GenMax hoặc tự thu) với cảnh khớp từng câu. Dùng khi người dùng gửi nhiều file .mov/.mp4/.jpg (IMG_xxxx) hoặc nói "edit thành vlog", "ghép các đoạn video này", "cắt bỏ đầu cuối", "sắp xếp video", "làm vlog vườn / đồng quê", "vlog bữa ăn", "thêm clip vào video trên", "đưa lên hook", "dùng nhạc kênh", "thêm giọng đọc", "kể chuyện storytelling", "thu giọng genmax", "khớp lời thoại", "kịch bản xây thương hiệu", kể cả khi không nhắc tên skill. Không dùng cho video affiliate sản phẩm hay video tạo bằng AI.
 ---
 
 # Vlog vườn quê
@@ -35,6 +35,7 @@ Chọn đoạn trong từng clip:
 - Mỗi cảnh ra khoảng 2-3 giây. Clip ngắn hơn thì dùng `out` để làm chậm. Có cảnh rơi, ném thì đặt `real` để phần hành động chạy tốc độ thật, chỉ làm chậm phần đã nằm yên; làm chậm cả cú rơi sẽ bị méo hình và mất tiếng va chạm.
 - Không cắt giữa câu nói: chọn đoạn không có tiếng nói, hoặc lấy trọn câu, hoặc đặt `gain: null` để thay bằng tiếng nền vườn. Cảnh làm chậm toàn bộ cũng dùng `null`.
 - Clip trùng nội dung chỉ dùng một lần và báo người dùng.
+- Người dùng gửi kèm ảnh thì dùng ảnh như một cảnh có lia máy, xem "Dùng ảnh" trong `references/plan.md`.
 
 ## Bước 3: Viết chữ dẫn chuyện
 

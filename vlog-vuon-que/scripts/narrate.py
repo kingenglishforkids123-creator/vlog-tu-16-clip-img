@@ -66,7 +66,7 @@ def build(a):
     end = t+.85; st = [0]+[round(c*F)-X//2 for c in cuts[1:]]+[round(end*F)-X]
     B = {k: v for k, v in P.items() if k != 'lines'}; B['shots'] = []
     for i, q in enumerate(shots):
-        q = {k: v for k, v in q.items() if k != 'captions'}; m = q.pop('max'); o = (st[i+1]+X-st[i]-(X if q.get('hold') and i else 0))/F
+        q = {k: v for k, v in q.items() if k != 'captions'}; m = q.pop('max', 999); o = (st[i+1]+X-st[i]-(X if q.get('hold') and i else 0))/F
         q['out'] = o; q['len'] = min(m, o)
         if o <= m+.01: q.pop('real', None); q['len'] = o
         q['texts'] = [[x-st[i]/F-.04, min(y+.12, (st[i+1]+X)/F)-st[i]/F, z] for k, x, y, z in cap if k == i and z[0] != '~']   # '~': spoken, not shown

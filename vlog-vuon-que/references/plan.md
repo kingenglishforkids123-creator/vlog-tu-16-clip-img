@@ -27,9 +27,20 @@
 | `trans` | Chuyển cảnh đi VÀO cảnh này: `fade`, `smoothleft`, `smoothup`, `smoothright`, `smoothdown`, `zoomin` | `fade` |
 | `hold` | Giữ khung hình đầu trong lúc chuyển cảnh, cho cảnh có vật rơi ngay đầu | false |
 | `push` | Đẩy máy nhẹ cho cảnh tĩnh, 0.03 đến 0.06 | 0 |
+| `move` | Chỉ cho ảnh: đường lia máy, xem "Dùng ảnh" | đẩy vào nhẹ |
 | `text` | Chữ dẫn chuyện. `\|` xuống dòng, `{...}` tô vàng | không |
 | `texts` | Nhiều chữ trong một cảnh: `[[từ, đến, "chữ"], ...]`, tính bằng giây từ đầu cảnh | không |
 | `text_delay` | Lùi chữ thêm vài giây, ví dụ chờ quả rơi xong | 0 |
+
+## Dùng ảnh
+
+`clip` có thể là file ảnh `.jpg`, `.png`, `.webp`. Bỏ `in`, `len`; ghi `out` là số giây (trong plan giọng kể thì bỏ cả `out` lẫn `max`). Ảnh không có tiếng.
+
+`"move": [[x, y, zoom], [x, y, zoom]]` là khung hình lúc đầu và lúc cuối: `x`, `y` là tâm khung tính từ 0 đến 1 theo chiều ngang, chiều cao của ảnh; `zoom` 1 là khung 9:16 lớn nhất, 2 là gần gấp đôi. Máy tự chạy êm giữa hai khung.
+
+- Mỗi ảnh một ý: đẩy vào đúng món đang nói, kéo ra để khoe toàn cảnh, hoặc lia theo chiều dài món. Đổi kiểu giữa các ảnh liền nhau.
+- Đặt món ở khoảng 40-50% chiều cao khung, vì phụ đề nằm ở khoảng 70%.
+- Một ảnh dùng hai lần được nếu cắt khung khác hẳn (cận một món, rồi toàn bàn). Zoom trên 2 dễ bị mờ.
 
 Chuyển cảnh dài 1/3 giây và chồng lên hai cảnh, nên tổng độ dài ngắn hơn tổng `out` khoảng 0,33 giây mỗi lần chuyển.
 
