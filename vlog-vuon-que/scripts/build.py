@@ -88,14 +88,15 @@ D = t/FPS
 
 def ts(x): return f'{int(x//3600)}:{int(x//60)%60:02d}:{x%60:05.2f}'
 ev = []
-def cap(b, e, x):
+def cap(b, e, x, top=False):
     x = x.replace('{','\x01').replace('}','\x02').replace('|','\\N').replace('\x01','{\\c&H3CD8FF&}').replace('\x02','{\\c&HFFFFFF&}')
-    ev.append(f'Dialogue: 0,{ts(b)},{ts(e)},C,,0,0,0,,{{\\fad(140,120)\\fscx86\\fscy86\\t(0,170,\\fscx100\\fscy100)}}{x}')
+    t = '\\an8\\pos(540,300)' if top else ''
+    ev.append(f'Dialogue: 0,{ts(b)},{ts(e)},C,,0,0,0,,{{{t}\\fad(140,120)\\fscx86\\fscy86\\t(0,170,\\fscx100\\fscy100)}}{x}')
 for i, s in enumerate(S):
     b = (s['st']+(X*.7 if i else 2))/FPS; e = (s['st']+s['k']-X*.6)/FPS if i < len(S)-1 else D-.25
     if s.get('texts'):
-        for q in s['texts']: cap(max(b, s['st']/FPS+q[0]), min(e+.15, s['st']/FPS+q[1]), q[2])
-    elif s.get('text'): cap(b+s.get('text_delay',0), e, s['text'])
+        for q in s['texts']: cap(max(b, s['st']/FPS+q[0]), min(e+.15, s['st']/FPS+q[1]), q[2], s.get('top'))
+    elif s.get('text'): cap(b+s.get('text_delay',0), e, s['text'], s.get('top'))
 open(f'{W}/c.ass','w',encoding='utf-8').write('''[Script Info]
 PlayResX: 1080
 PlayResY: 1920
