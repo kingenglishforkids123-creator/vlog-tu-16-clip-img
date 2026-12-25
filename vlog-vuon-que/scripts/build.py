@@ -13,6 +13,11 @@ def probe(f):
 
 ap = argparse.ArgumentParser(); ap.add_argument('plan'); ap.add_argument('out'); ap.add_argument('--work', required=True); a = ap.parse_args()
 P = json.load(open(a.plan, encoding='utf-8')); W = os.path.abspath(a.work); os.makedirs(W, exist_ok=True); S = P['shots']
+THEME = f'{A}/nhac_chu_de_kenh.mp3'
+if P.get('music','theme') == 'theme' and not os.path.isfile(THEME):   # the theme is private, so a fresh clone has no copy
+    u = glob.glob(os.path.expanduser('~/.claude/uploads/**/*nhac_chu_de_kenh*.mp3'), recursive=True)
+    if not u: sys.exit('Missing assets/nhac_chu_de_kenh.mp3: ask the user to upload the channel theme, or set "music": null')
+    shutil.copy(max(u, key=os.path.getmtime), THEME)
 def find(c):
     if os.path.isfile(c): return os.path.abspath(c)
     m = sorted(f for f in glob.glob(os.path.join(P.get('clips_dir','.'),'*')) if c in os.path.basename(f))
@@ -119,7 +124,7 @@ if P.get('bed'):
 mus = P.get('music','theme')
 F.append(f"{''.join(amb)}amix={len(amb)}:normalize=0:duration=longest,apad=whole_dur={D},atrim=0:{D},highpass=f=120:p=2,highpass=f=120,loudnorm=I={-24 if mus else -18}:TP={-6 if mus else -2}:LRA=11,aresample=48000[amb]")
 if mus:
-    mf = f'{A}/nhac_chu_de_kenh.mp3' if mus == 'theme' else os.path.abspath(mus)
+    mf = THEME if mus == 'theme' else os.path.abspath(mus)
     ml = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',mf]))
     I += ['-stream_loop',str(int(D//ml)),'-t',str(D+1),'-i',mf]   # finite on purpose: an endless input never lets ffmpeg exit
     F.append(f'[{m}:a]atrim=0:{D},asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo,afade=t=out:st={D-2}:d=2,loudnorm=I=-17:TP=-3:LRA=9,aresample=48000[mu]'); mix.append('[mu]')

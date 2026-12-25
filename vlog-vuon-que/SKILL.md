@@ -78,6 +78,8 @@ Khi người dùng muốn giọng đọc, kể chuyện, thu voice hoặc khớp
 
 Mốc trong nhạc: 0-9 giây sáo mở màn (hợp với hook), 9,5 giây nhịp vào (hợp với lúc vào vườn), 29-57 giây cao trào (hợp với lúc thu hoạch), 57-76 giây lắng xuống, 76-105 giây cao trào lần hai, sau đó là đoạn kết.
 
+**Không có file nhạc** (skill lấy từ repo công khai, nhạc để riêng tư nên không nằm trong đó): kiểm tra ngay lúc nhận clip. Người dùng gửi kèm `nhac_chu_de_kenh.mp3` thì `build.py` tự tìm và chép vào `assets/`. Chưa gửi thì xin họ file này trước khi dựng, đừng tự thay nhạc khác. Không commit file nhạc.
+
 Nếu người dùng muốn nhạc mới, công cụ tạo nhạc của vidIQ tính credit: báo giá và chờ đồng ý trước.
 
 ## Caption đăng Facebook

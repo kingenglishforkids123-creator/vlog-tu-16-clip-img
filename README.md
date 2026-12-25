@@ -3,6 +3,7 @@
 Dựng vlog vườn quê dọc 9:16 từ clip điện thoại: cắt cảnh 2-3 giây, chuyển cảnh, chữ dẫn chuyện, nhạc chủ đề kênh, và bản có giọng kể chuyện miền Tây.
 
 - `vlog-vuon-que/`: skill dựng video (hướng dẫn trong `SKILL.md`), kèm font.
+- `.claude/skills/vlog-vuon-que`: liên kết tới skill, để phiên Claude Code mở với repo này gõ `/vlog-vuon-que` là có.
 - `plans/`: bản dựng tiếng Việt và tiếng Anh.
 - `vlog-vuon-que/scripts/narrate.py`: bản có giọng kể, cắt cảnh theo từng câu nói. Hướng dẫn: `vlog-vuon-que/references/giong-ke.md`.
 
