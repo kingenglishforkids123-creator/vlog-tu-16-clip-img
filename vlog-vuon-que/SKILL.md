@@ -1,6 +1,6 @@
 ---
 name: vlog-vuon-que
-description: Dựng vlog dọc 9:16 từ clip và ảnh quay bằng điện thoại về vườn cây, nhà quê, vật nuôi, thu hoạch, bữa ăn, quán xá. Cắt phần thừa, mỗi cảnh 2-3 giây, chọn hook, sắp thành câu chuyện, chuyển cảnh mượt, chữ dẫn chuyện, nhạc riêng của kênh, và giọng kể miền Tây (Dang Pham, Linh Phuong trên GenMax hoặc tự thu) với cảnh khớp từng câu. Dùng khi người dùng gửi nhiều file .mov/.mp4/.jpg (IMG_xxxx) hoặc nói "edit thành vlog", "ghép các đoạn video này", "cắt bỏ đầu cuối", "sắp xếp video", "làm vlog vườn / đồng quê", "vlog bữa ăn", "thêm clip vào video trên", "đưa lên hook", "dùng nhạc kênh", "thêm giọng đọc", "kể chuyện storytelling", "thu giọng genmax", "khớp lời thoại", "kịch bản xây thương hiệu", kể cả khi không nhắc tên skill. Không dùng cho video affiliate sản phẩm hay video tạo bằng AI.
+description: Dựng vlog dọc 9:16 từ clip và ảnh quay bằng điện thoại về vườn cây, nhà quê, vật nuôi, thu hoạch, bữa ăn, quán xá. Cắt phần thừa, mỗi cảnh 2-3 giây, chọn hook, sắp thành câu chuyện, chuyển cảnh mượt, chữ dẫn chuyện, nhạc riêng của kênh, và giọng kể miền Tây (Dang Pham, Linh Phuong trên GenMax hoặc tự thu) với cảnh khớp từng câu. Dùng khi người dùng gửi nhiều file .mov/.mp4/.jpg (IMG_xxxx) hoặc nói "edit thành vlog", "ghép các đoạn video này", "cắt bỏ đầu cuối", "sắp xếp video", "làm vlog vườn / đồng quê", "vlog bữa ăn", "thêm clip vào video trên", "đưa lên hook", "dùng nhạc kênh", "thêm giọng đọc", "kể chuyện storytelling", "thu giọng genmax", "khớp lời thoại", "kịch bản xây thương hiệu", "bỏ bia rượu thuốc lá", kể cả khi không nhắc tên skill. Không dùng cho video affiliate sản phẩm hay video tạo bằng AI.
 ---
 
 # Vlog vườn quê
@@ -18,6 +18,8 @@ python3 <skill>/scripts/scan.py --out <nháp>/scan <clip1> <clip2> ...
 Script in độ dài từng clip, báo clip trùng nội dung, và tạo các tấm `sheet_*.jpg` (mỗi hàng một clip, có mốc giây) cùng `sound.jpg` (phổ âm thanh, trục ngang là thời gian từ đầu đến cuối clip). Mở xem tất cả. Với clip dài hơn 10 giây, chạy lại riêng clip đó với `--cols 24` để tìm khoảnh khắc đẹp.
 
 Đọc phổ âm: vệt dọc sáng phủ mọi tần số là tiếng va chạm (quả rơi). Các vệt ngang uốn lượn xếp tầng ở phần thấp là tiếng người nói.
+
+**Soi bia, rượu, thuốc lá.** Video đăng Facebook nên trong hình, lời kể, chữ và caption đều không được có bia, rượu, thuốc lá, kể cả bảng hiệu hay câu đùa trên tường. Clip quay ở quán ăn, quán cà phê, khách sạn, tiệc, phố xá thì đọc `references/noi-dung-facebook.md` và soi bằng hình lớn trước khi viết lời.
 
 ## Bước 2: Lên kịch bản cảnh
 
@@ -60,7 +62,7 @@ Chọn chuyển cảnh theo ý nghĩa, đừng dùng ngẫu nhiên: `fade` trong
 
 ## Bước 5: Kiểm tra rồi giao
 
-`build.py` tự tạo `<nháp>/seg/check.jpg` và in độ dài, âm lượng, các đoạn hình bị đứng. Mở ảnh xem: chữ đúng dấu và không tràn, đúng thứ tự, không khung hình nhòe hay đen. Đỉnh âm nên dưới -1 dB, âm lượng khoảng -14 đến -16 LUFS. Có hình đứng ngoài cảnh `hold` thì sửa.
+`build.py` tự tạo `<nháp>/seg/check.jpg` và in độ dài, âm lượng, các đoạn hình bị đứng. Mở ảnh xem: chữ đúng dấu và không tràn, đúng thứ tự, không khung hình nhòe hay đen. Đỉnh âm nên dưới -1 dB, âm lượng khoảng -14 đến -16 LUFS. Có hình đứng ngoài cảnh `hold` thì sửa. Còn bia, rượu, thuốc lá trong hình, lời hay caption thì sửa rồi mới giao.
 
 Gửi video cho người dùng kèm bảng thời gian ngắn, những clip bị làm chậm hoặc thay tiếng, và những câu chữ cần họ xác nhận. Nói rõ là chỉ kiểm tra âm thanh bằng phân tích chứ không nghe được.
 
@@ -96,4 +98,5 @@ Ví dụ:
 - **"đưa ... lên hook":** đổi thứ tự trong plan và viết lại chữ cho mạch chuyện liền.
 - **"vào chuyện tự nhiên hơn", "bỏ câu giới thiệu":** viết lại mở đầu theo mục "Mở đầu" trong `references/kich-ban-storytelling.md`, chỉ thu lại các câu đó, sửa caption cho khớp.
 - **"thu lại câu ...":** chỉ thu lại câu đó, thay bằng `narrate.py split --lines`, rồi dựng lại.
+- **"theo tiêu chuẩn cộng đồng", "bỏ bia rượu, thuốc lá":** làm theo `references/noi-dung-facebook.md`, soi cả các video đã giao, xuất bản mới cạnh bản cũ và viết lại caption có nhắc tới cảnh đã bỏ.
 - **"video 1", "video trên" mà có nhiều bản:** làm cho bản hợp lý nhất và nói rõ đã chọn bản nào.
