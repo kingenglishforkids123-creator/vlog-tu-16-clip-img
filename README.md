@@ -5,7 +5,7 @@ Dựng vlog vườn quê dọc 9:16 từ clip điện thoại: cắt cảnh 2-3 
 - `vlog-vuon-que/`: skill dựng video (hướng dẫn trong `SKILL.md`), kèm font.
 - `plans/`: bản dựng tiếng Việt và tiếng Anh.
 - `vlog-vuon-que/scripts/narrate.py`: bản có giọng kể, cắt cảnh theo từng câu nói. Hướng dẫn: `vlog-vuon-que/references/giong-ke.md`.
-- `kho-tri-thuc/`: kho ghi chú mở bằng Obsidian, gồm phân tích video quy trình AI, thẻ tri thức, kịch bản và prompt mẫu.
+- `Dang Pham - Kho tri thức/`: kho tri thức của Dang Pham, mở bằng Obsidian, gồm phân tích video quy trình AI, thẻ tri thức, kịch bản và prompt mẫu.
 
 ## Chạy
 
