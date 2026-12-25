@@ -9,7 +9,7 @@ moc: "2:26–3:00"
 
 Gom mọi kịch bản, ý tưởng, hồ sơ vào một kho ghi chú có liên kết, để cả người và AI cùng đọc.
 
-**Trong video (2:26–3:00):** Kho Obsidian của người hướng dẫn có hơn 500 video, chia thư mục đánh số, có thẻ tri thức, bản đồ chủ đề và một file CLAUDE ở gốc.
+**Trong video (Video 1, 2:26–3:00):** Kho Obsidian của người hướng dẫn có hơn 500 video, chia thư mục đánh số, có thẻ tri thức, bản đồ chủ đề và một file CLAUDE ở gốc.
 
 **Áp dụng:** Giá trị nằm ở liên kết: AI nhắc bài "Hải Nam cấm xe xăng" đã có trong kho để hai video không trùng nhau.
 

@@ -9,7 +9,7 @@ moc: "1:47–2:19"
 
 Một AI gom dữ liệu, AI thứ hai viết và soát lại AI thứ nhất. File trung gian là điểm bàn giao.
 
-**Trong video (1:47–2:19):** Doubao đưa file Word. Claude Code đọc file đó, tìm web thêm, phát hiện số đã cũ và thay toàn bộ.
+**Trong video (Video 1, 1:47–2:19):** Doubao đưa file Word. Claude Code đọc file đó, tìm web thêm, phát hiện số đã cũ và thay toàn bộ.
 
 **Áp dụng:** Luôn giao cho AI thứ hai nhiệm vụ phản biện, không chỉ viết lại cho hay.
 

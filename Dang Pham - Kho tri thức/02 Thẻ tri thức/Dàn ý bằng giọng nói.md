@@ -9,7 +9,7 @@ moc: "1:15–1:47"
 
 Nói chuyện qua lại với AI để dựng sườn bài, tận dụng thời gian chết, rồi yêu cầu xuất ra một file.
 
-**Trong video (1:15–1:47):** Cuộc trò chuyện diễn ra lúc tập thể dục: xin số liệu, xin 3–5 luận điểm, hỏi thêm vai trò chính sách, tự chốt mạch bài, xuất Word.
+**Trong video (Video 1, 1:15–1:47):** Cuộc trò chuyện diễn ra lúc tập thể dục: xin số liệu, xin 3–5 luận điểm, hỏi thêm vai trò chính sách, tự chốt mạch bài, xuất Word.
 
 **Áp dụng:** Kết thúc mỗi buổi nói bằng một câu: "Tổng hợp thành file gồm mở đầu, luận điểm, số liệu, nguồn kèm link".
 

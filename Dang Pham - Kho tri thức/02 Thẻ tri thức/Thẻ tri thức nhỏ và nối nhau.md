@@ -9,7 +9,7 @@ moc: "2:42–2:52"
 
 Mỗi thẻ một ý, đặt tên bằng chính ý đó, nối với ít nhất hai thẻ khác.
 
-**Trong video (2:42–2:52):** Biểu đồ của người hướng dẫn có các thẻ như "Người nấu cơm cũng cần được thương", "Than mãi thành thật", cùng nối về trang "Tất cả thẻ tri thức".
+**Trong video (Video 1, 2:42–2:52):** Biểu đồ của người hướng dẫn có các thẻ như "Người nấu cơm cũng cần được thương", "Than mãi thành thật", cùng nối về trang "Tất cả thẻ tri thức".
 
 **Áp dụng:** Mỗi kịch bản xong thì tách 2–4 thẻ. Sau 50 video bạn có vài trăm ý dùng lại được.
 

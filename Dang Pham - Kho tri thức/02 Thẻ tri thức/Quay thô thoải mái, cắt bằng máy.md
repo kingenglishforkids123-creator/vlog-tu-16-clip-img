@@ -9,7 +9,7 @@ moc: "0:24–0:29, 3:58"
 
 Cứ quay liền mạch và nói lại khi vấp. Máy nghe từng cụm rồi bỏ phần lặp.
 
-**Trong video (0:24–0:29, 3:58):** Bản thô 12:24 chia thành 253 cụm, bỏ 109 cụm (câu nói lại 2–4 lần, câu hỏng, tiếng ừ/ờ), còn 7:59.
+**Trong video (Video 1, 0:24–0:29, 3:58):** Bản thô 12:24 chia thành 253 cụm, bỏ 109 cụm (câu nói lại 2–4 lần, câu hỏng, tiếng ừ/ờ), còn 7:59.
 
 **Áp dụng:** Khi vấp, dừng một nhịp rồi nói lại trọn câu. Cụm nào máy nghe không rõ thì bắt nó nghe lại trước khi cắt.
 

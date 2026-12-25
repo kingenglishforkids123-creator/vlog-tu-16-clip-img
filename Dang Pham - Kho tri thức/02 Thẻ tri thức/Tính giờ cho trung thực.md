@@ -9,7 +9,7 @@ moc: "0:12, 4:40–4:47"
 
 "30 phút" là công bấm tay của người đã có sẵn hệ thống, không phải thời gian từ số 0.
 
-**Trong video (0:12, 4:40–4:47):** Riêng kịch bản 20 phút cộng quay 12:24 đã quá 30 phút, chưa tính dựng. File Doubao ghi 5/12, còn đồng hồ máy lúc quay clip là thứ Hai 7/12.
+**Trong video (Video 1, 0:12, 4:40–4:47):** Riêng kịch bản 20 phút cộng quay 12:24 đã quá 30 phút, chưa tính dựng. File Doubao ghi 5/12, còn đồng hồ máy lúc quay clip là thứ Hai 7/12.
 
 **Áp dụng:** Đo ba số riêng: giờ bấm tay, giờ chờ máy, giờ xây hệ thống ban đầu.
 

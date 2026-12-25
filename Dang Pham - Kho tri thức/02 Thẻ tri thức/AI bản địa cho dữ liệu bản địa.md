@@ -9,7 +9,7 @@ moc: "0:55–1:39"
 
 Chọn công cụ có dữ liệu sâu về thị trường của chủ đề và hỏi bằng chính ngôn ngữ đó.
 
-**Trong video (0:55–1:39):** Người hướng dẫn dùng Doubao, nói toàn bộ bằng tiếng Trung, vì cho rằng nó nắm dữ liệu Trung Quốc sâu và nhanh hơn AI nước ngoài. Đây là nhận định của người hướng dẫn, video không đưa phép so sánh.
+**Trong video (Video 1, 0:55–1:39):** Người hướng dẫn dùng Doubao, nói toàn bộ bằng tiếng Trung, vì cho rằng nó nắm dữ liệu Trung Quốc sâu và nhanh hơn AI nước ngoài. Đây là nhận định của người hướng dẫn, video không đưa phép so sánh.
 
 **Áp dụng:** Chủ đề Mỹ thì hỏi bằng tiếng Anh và bắt AI dẫn về nguồn gốc: SEC, BLS, Census, trang nhà đầu tư của công ty.
 
