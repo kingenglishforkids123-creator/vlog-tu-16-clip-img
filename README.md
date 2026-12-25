@@ -6,6 +6,7 @@ Dựng vlog vườn quê dọc 9:16 từ clip điện thoại: cắt cảnh 2-3 
 - `plans/`: bản dựng tiếng Việt và tiếng Anh.
 - `vlog-vuon-que/scripts/narrate.py`: bản có giọng kể, cắt cảnh theo từng câu nói. Hướng dẫn: `vlog-vuon-que/references/giong-ke.md`.
 - `Dang Pham - Kho tri thức/`: kho tri thức của Dang Pham, mở bằng Obsidian, gồm phân tích video quy trình AI, thẻ tri thức, kịch bản và prompt mẫu.
+- `trang-lien-ket-dang-pham/`: trang liên kết cá nhân của Dang Pham (link in bio). Sửa liên kết ở khối `LINKS` trong `index.html`, thay ảnh bằng cách chép đè `hero.jpg`.
 
 ## Chạy
 
