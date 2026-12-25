@@ -1,0 +1,34 @@
+{
+  "search": "-file:README -file:CLAUDE",
+  "showOrphans": false,
+  "colorGroups": [
+    {
+      "query": "path:\"05 Bản đồ chủ đề\"",
+      "color": {
+        "a": 1,
+        "rgb": 14942251
+      }
+    },
+    {
+      "query": "path:\"02 Thẻ tri thức\"",
+      "color": {
+        "a": 1,
+        "rgb": 3900150
+      }
+    },
+    {
+      "query": "path:\"01 Kịch bản\"",
+      "color": {
+        "a": 1,
+        "rgb": 16096779
+      }
+    },
+    {
+      "query": "path:\"00 Trang chủ\"",
+      "color": {
+        "a": 1,
+        "rgb": 1118481
+      }
+    }
+  ]
+}

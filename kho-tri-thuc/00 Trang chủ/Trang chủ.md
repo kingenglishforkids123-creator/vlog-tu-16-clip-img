@@ -10,6 +10,7 @@ Mở biểu đồ của Obsidian để xem mạng lưới. Bắt đầu từ nă
 
 ## Đang có
 
+- [[Tất cả thẻ tri thức]]
 - [[Phân tích video Lụa Nguyễn]]
 - Kịch bản: [[8 phút video với AI, 30 phút có thật không]]
 - [[Mẫu prompt sản xuất]] · [[Mẫu thẻ tri thức]]
